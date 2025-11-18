@@ -80,10 +80,48 @@ body {
     font-size: 16px;
     color: #444;
     margin-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .weather-icon {
     width: 120px;
     height: 120px;
     margin: 10px 0;
+}
+
+
+/* Default background */
+body {
+    transition: background 0.6s ease;
+
+}
+
+/* Sunny / Clear */
+.sunny-bg {
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+/* Cloudy */
+.cloudy-bg {
+    background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+}
+
+/* Rain */
+.rainy-bg {
+    background: linear-gradient(135deg, #4b79a1, #283e51);
+}
+
+/* Thunderstorm */
+.storm-bg {
+    background: linear-gradient(135deg, #232526, #414345);
+}
+
+/* Snow */
+.snow-bg {
+    background: linear-gradient(135deg, #e6e9f0, #eef1f5);
+}
+
+/* Mist / Fog */
+.mist-bg {
+    background: linear-gradient(135deg, #606c88, #3f4c6b);
 }
